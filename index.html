@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>KAC loadsheet</title>
+<meta name="apple-mobile-web-app-title" content="KAC loadsheet">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-2{margin-top:.5rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-12{height:3rem}.h-auto{height:auto}.min-h-screen{min-height:100vh}.w-12{width:3rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-6xl{max-width:72rem}.flex-1{flex:1 1 0%}.border-collapse{border-collapse:collapse}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-\[\#334155\]\/70>:not([hidden])~:not([hidden]){border-color:rgba(51,65,85,.7)}.overflow-x-auto{overflow-x:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-\[\#334155\]{--tw-border-opacity:1;border-color:rgb(51 65 85/var(--tw-border-opacity,1))}.border-\[\#38bdf8\]{--tw-border-opacity:1;border-color:rgb(56 189 248/var(--tw-border-opacity,1))}.border-amber-400\/70{border-color:rgba(251,191,36,.7)}.border-emerald-500\/40{border-color:rgba(16,185,129,.4)}.border-rose-500\/40{border-color:rgba(244,63,94,.4)}.border-sky-400\/30{border-color:rgba(56,189,248,.3)}.border-sky-400\/40{border-color:rgba(56,189,248,.4)}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.border-slate-600{--tw-border-opacity:1;border-color:rgb(71 85 105/var(--tw-border-opacity,1))}.border-slate-900{--tw-border-opacity:1;border-color:rgb(15 23 42/var(--tw-border-opacity,1))}.bg-\[\#0b1220\]{--tw-bg-opacity:1;background-color:rgb(11 18 32/var(--tw-bg-opacity,1))}.bg-\[\#0f172a\]{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-\[\#1e293b\]{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-\[\#1e293b\]\/80{background-color:rgba(30,41,59,.8)}.bg-amber-500\/15{background-color:rgba(245,158,11,.15)}.bg-emerald-500\/15{background-color:rgba(16,185,129,.15)}.bg-emerald-500\/20{background-color:rgba(16,185,129,.2)}.bg-rose-500\/15{background-color:rgba(244,63,94,.15)}.bg-rose-500\/20{background-color:rgba(244,63,94,.2)}.bg-sky-500\/10{background-color:rgba(14,165,233,.1)}.bg-sky-500\/15{background-color:rgba(14,165,233,.15)}.bg-sky-500\/20{background-color:rgba(14,165,233,.2)}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.p-2{padding:.5rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-8{padding:2rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-4{padding-top:1rem}.pb-4,.py-4{padding-bottom:1rem}.pt-1{padding-top:.25rem}.text-left{text-align:left}.text-right{text-align:right}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11px\]{font-size:11px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.text-\[\#38bdf8\]{--tw-text-opacity:1;color:rgb(56 189 248/var(--tw-text-opacity,1))}.text-\[\#94a3b8\]{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-\[\#f8fafc\]{--tw-text-opacity:1;color:rgb(248 250 252/var(--tw-text-opacity,1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-emerald-200{--tw-text-opacity:1;color:rgb(167 243 208/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211/var(--tw-text-opacity,1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175/var(--tw-text-opacity,1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-teal-300{--tw-text-opacity:1;color:rgb(94 234 212/var(--tw-text-opacity,1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.hover\:border-slate-500:hover{--tw-border-opacity:1;border-color:rgb(100 116 139/var(--tw-border-opacity,1))}.hover\:bg-emerald-500\/30:hover{background-color:rgba(16,185,129,.3)}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-\[\#38bdf8\]:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(56 189 248/var(--tw-ring-opacity,1))}@media (min-width:640px){.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:gap-4{gap:1rem}.sm\:p-6{padding:1.5rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:768px){.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:1024px){.lg\:col-span-6{grid-column:span 6/span 6}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}}@media (min-width:1280px){.xl\:grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr))}.xl\:grid-cols-6{grid-template-columns:repeat(6,minmax(0,1fr))}}</style>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-2: #0b1220;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    html {
+      -webkit-text-size-adjust: 100%;
+      color-scheme: dark;
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    input, select, textarea {
+      min-width: 0 !important;
+      max-width: 100% !important;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    input[type="date"],
+    input[type="time"],
+    input[type="number"],
+    input[type="text"],
+    select {
+      -webkit-appearance: none;
+      appearance: none;
+      min-height: 2.65rem;
+      line-height: 1.35rem;
+      font-size: 16px;
+      background-color: var(--card-2);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    @media (min-width: 640px) {
+      input[type="date"],
+      input[type="time"],
+      input[type="number"],
+      input[type="text"],
+      select {
+        min-height: 2.5rem;
+        line-height: 1.25rem;
+        font-size: 0.875rem;
+      }
+    }
+
+    .grid > div,
+    .flex > div {
+      min-width: 0;
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      html {
+        color-scheme: light;
+      }
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      #print-loadsheet-area {
+        display: block !important;
+      }
+    }
+  </style><style>@media screen{html.dag{filter:invert(1) hue-rotate(180deg)}html.dag img{filter:invert(1) hue-rotate(180deg)}}</style></head>
+<body class="bg-[#0f172a] text-[#f8fafc] min-h-screen antialiased">
+<header class="bg-[#0b1220] border-b border-[#334155] no-print" style="padding-top:env(safe-area-inset-top)">
+<div class="max-w-6xl mx-auto px-4 py-3 flex items-center gap-3">
+<img src="icon-192.png" alt="Logo Kempische Aeroclub" class="w-12 h-12 rounded-xl">
+<h1 class="text-lg font-bold flex-1">KAC loadsheet</h1>
+<button type="button" id="b-theme" aria-label="Dag of nacht" class="rounded-lg border border-slate-600 px-3 py-2">☀️</button></div></header>
+<main class="max-w-6xl mx-auto px-4 py-4 space-y-4">
+<p class="no-print rounded-xl border border-amber-400/70 bg-amber-500/15 p-3 text-sm">⚠️ Gebruik op eigen verantwoordelijkheid. Deze app is een hulpmiddel; de piloot-gezagvoerder controleert de berekening met het vlieghandboek (AFM/POH) en het actuele weegrapport.</p>
+<section id="view-wb" class="space-y-6">
+      <div class="bg-[#1e293b] rounded-2xl shadow-lg border border-[#334155] p-4 sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-[#334155]">
+          <div class="min-w-0">
+            <h2 class="text-lg font-bold text-[#f8fafc]">Weight &amp; Balance / Loadsheet</h2>
+            <p class="text-xs sm:text-sm text-[#94a3b8]">Berekening van verkeerslast, ZFW, TOW en landingsgewicht (LW) met zwaartepuntcontrole.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="wb-status-badge" class="text-xs font-bold px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">
+              BINNEN LIMIETEN
+            </span>
+            
+            <button
+              type="button"
+              onclick="printA4Loadsheet()"
+              class="px-3.5 py-2 rounded-xl border border-emerald-500/40 bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-200 text-xs font-bold transition cursor-pointer"
+            >
+              A4 Loadsheet / Print
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
+          <button
+            type="button"
+            id="wb-ac-DR400"
+            onclick="selectWBAircraft('DR400')"
+            class="p-3.5 rounded-xl border-2 border-[#38bdf8] bg-sky-500/10 text-left transition cursor-pointer"
+          >
+            <div class="font-bold text-sm text-[#f8fafc]">Robin DR400/180</div>
+            <div class="text-xs text-[#94a3b8] mt-0.5">Standaard OO-NTB &bull; DOW 608,3 kg &bull; MTOW 1000 kg</div>
+          </button>
+          <button
+            type="button"
+            id="wb-ac-SF25C"
+            onclick="selectWBAircraft('SF25C')"
+            class="p-3.5 rounded-xl border-2 border-[#334155] bg-[#0b1220] hover:border-slate-500 text-left transition cursor-pointer"
+          >
+            <div class="font-bold text-sm text-[#f8fafc]">Falke SF25C (TMG)</div>
+            <div class="text-xs text-[#94a3b8] mt-0.5">Standaard PH-1271 &bull; DOW 467,3 kg &bull; MTOW 650 kg</div>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-3 sm:gap-4 mb-4">
+          <div class="min-w-0">
+            <label for="wb-reg" class="block text-xs font-semibold uppercase text-[#94a3b8] mb-1 truncate">Registratie</label>
+            <input type="text" id="wb-reg" value="OO-NTB" oninput="this.value=this.value.toUpperCase(); calculateWB();" class="w-full min-w-0 px-3 py-2 rounded-xl border border-[#334155] bg-[#0b1220] text-[#f8fafc] font-mono font-semibold uppercase focus:outline-none focus:ring-2 focus:ring-[#38bdf8]">
+          </div>
+          <div class="min-w-0">
+            <label for="wb-date" class="block text-xs font-semibold uppercase text-[#94a3b8] mb-1 truncate">Datum</label>
+            <input type="date" id="wb-date" onchange="calculateWB()" class="w-full min-w-0 px-3 py-2 rounded-xl border border-[#334155] bg-[#0b1220] text-[#f8fafc] focus:outline-none focus:ring-2 focus:ring-[#38bdf8]">
+          </div>
+          <div class="min-w-0">
+            <label for="wb-checked-by" class="block text-xs font-semibold uppercase text-[#94a3b8] mb-1 truncate">Naam piloot</label>
+            <input type="text" id="wb-checked-by" value="" placeholder="Je naam" autocomplete="name" oninput="calculateWB()" class="w-full min-w-0 px-3 py-2 rounded-xl border border-[#334155] bg-[#0b1220] text-[#f8fafc] focus:outline-none focus:ring-2 focus:ring-[#38bdf8]">
+          </div>
+          <div class="min-w-0">
+            <label for="wb-from" class="block text-xs font-semibold uppercase text-[#94a3b8] mb-1 truncate">Vertrek (From)</label>
+            <input type="text" id="wb-from" value="EBWE" list="icao-list" oninput="this.value=this.value.toUpperCase(); calculateWB();" class="w-full min-w-0 px-3 py-2 rounded-xl border border-[#334155] bg-[#0b1220] text-[#f8fafc] font-mono uppercase focus:outline-none focus:ring-2 focus:ring-[#38bdf8]">
+          </div>
+          <div class="min-w-0">
+            <label for="wb-to" class="block text-xs font-semibold uppercase text-[#94a3b8] mb-1 truncate">Aankomst (To)</label>
+            <input type="text" id="wb-to" value="EBWE" list="icao-list" oninput="this.value=this.value.toUpperCase(); calculateWB();" class="w-full min-w-0 px-3 py-2 rounded-xl border border-[#334155] bg-[#0b1220] text-[#f8fafc] font-mono uppercase focus:outline-none focus:ring-2 focus:ring-[#38bdf8]">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-3 sm:gap-4 mb-4">
+          <div class="min-w-0">
+            <label for="wb-w-pilot" class="block text-xs font-semibold uppercase text-[#94a3b8] mb-1 truncate">Gewicht piloot (kg)</label>
+            <input type="number" step="0.5" min="0" id="wb-w-pilot" value="" placeholder="0" oninput="calculateWB()" class="w-full min-w-0 px-3 py-2 rounded-xl border border-[#334155] bg-[#0b1220] text-[#f8fafc] font-mono focus:outline-none focus:ring-2 focus:ring-[#38bdf8]">
+          </div>
+          <div class="min-w-0">
+            <label id="wb-lbl-front" for="wb-w-front" class="block text-xs font-semibold uppercase text-[#94a3b8] mb-1 truncate">Voorpassagier (kg)</label>
+            <input type="number" step="0.5" min="0" id="wb-w-front" value="" placeholder="0" oninput="calculateWB()" class="w-full min-w-0 px-3 py-2 rounded-xl border border-[#334155] bg-[#0b1220] text-[#f8fafc] font-mono focus:outline-none focus:ring-2 focus:ring-[#38bdf8]">
+          </div>
+          <div id="wb-rear-wrap" class="min-w-0">
+            <label for="wb-w-rear" class="block text-xs font-semibold uppercase text-[#94a3b8] mb-1 truncate">Achterbank (kg)</label>
+            <input type="number" step="0.5" min="0" id="wb-w-rear" value="0" oninput="calculateWB()" class="w-full min-w-0 px-3 py-2 rounded-xl border border-[#334155] bg-[#0b1220] text-[#f8fafc] font-mono focus:outline-none focus:ring-2 focus:ring-[#38bdf8]">
+          </div>
+          <div class="min-w-0">
+            <label for="wb-w-bag" class="block text-xs font-semibold uppercase text-[#94a3b8] mb-1 truncate">Bagage (kg)</label>
+            <input type="number" step="0.5" min="0" id="wb-w-bag" value="10" oninput="calculateWB()" class="w-full min-w-0 px-3 py-2 rounded-xl border border-[#334155] bg-[#0b1220] text-[#f8fafc] font-mono focus:outline-none focus:ring-2 focus:ring-[#38bdf8]">
+          </div>
+          <div class="min-w-0">
+            <label id="wb-lbl-fuel" for="wb-fuel-l" class="block text-xs font-semibold uppercase text-[#94a3b8] mb-1 truncate">Brandstof (L — max 110)</label>
+            <input type="number" step="1" min="0" id="wb-fuel-l" value="110" oninput="calculateWB()" class="w-full min-w-0 px-3 py-2 rounded-xl border border-[#334155] bg-[#0b1220] text-[#f8fafc] font-mono focus:outline-none focus:ring-2 focus:ring-[#38bdf8]">
+          </div>
+          <div class="min-w-0">
+            <label for="wb-trip-hours" class="block text-xs font-semibold uppercase text-[#94a3b8] mb-1 truncate">Geplande duur (u)</label>
+            <input type="number" step="0.1" min="0" id="wb-trip-hours" value="1.1" oninput="calculateWB()" class="w-full min-w-0 px-3 py-2 rounded-xl border border-[#334155] bg-[#0b1220] text-[#f8fafc] font-mono focus:outline-none focus:ring-2 focus:ring-[#38bdf8]">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 mb-4">
+          <div class="px-3.5 py-2.5 rounded-xl border border-[#334155] bg-[#0b1220] flex items-center justify-between gap-2 text-xs">
+            <span class="font-semibold text-[#94a3b8] uppercase">Verbruiksnorm:</span>
+            <span id="wb-burn-norm" class="font-mono font-bold text-[#f8fafc]">25 kg/u (0.72 kg/L)</span>
+          </div>
+          <div class="px-3.5 py-2.5 rounded-xl border border-sky-400/30 bg-sky-500/10 flex items-center justify-between gap-2 text-xs">
+            <span class="font-semibold text-sky-300 uppercase">Geplande duur (HH:MM / u):</span>
+            <span id="wb-duration-display" class="font-mono font-bold text-[#38bdf8] tabular-nums">01:06 (1.10 u)</span>
+          </div>
+        </div>
+
+        <div id="wb-warnings" class="space-y-2 mb-4"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+          <div class="lg:col-span-6 overflow-x-auto border border-[#334155] rounded-xl bg-[#0b1220]">
+            <table class="w-full text-xs sm:text-sm text-left border-collapse tabular-nums">
+              <thead class="bg-[#0b1220] text-[#94a3b8] border-b border-[#334155]">
+                <tr>
+                  <th class="py-2.5 px-3">Beladingspost</th>
+                  <th class="py-2.5 px-3 text-right">Massa (kg)</th>
+                  <th id="wb-th-arm" class="py-2.5 px-3 text-right">Arm (mm)</th>
+                  <th id="wb-th-mom" class="py-2.5 px-3 text-right">Moment (mmkg)</th>
+                </tr>
+              </thead>
+              <tbody id="wb-table-body" class="divide-y divide-[#334155]/70 text-[#f8fafc]"></tbody>
+            </table>
+          </div>
+
+          <div class="lg:col-span-6 bg-[#0b1220] border border-[#334155] rounded-xl p-4 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#38bdf8]">Zwaartepunt Enveloppe (CG)</span>
+              <span id="wb-category-pill" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sky-500/15 text-[#38bdf8] border border-sky-400/30">NORMAL</span>
+            </div>
+            <div id="wb-cg-chart"></div>
+            <div id="wb-cg-summary" class="grid grid-cols-1 gap-1.5 text-xs text-slate-300 pt-1"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+</main>
+<datalist id="icao-list">
+    <option value="EBWE">Weelde</option>
+    <option value="EBAW">Antwerpen</option>
+    <option value="EBKT">Kortrijk-Wevelgem</option>
+    <option value="EBOS">Oostende-Brugge</option>
+    <option value="EBCI">Charleroi</option>
+    <option value="EBZH">Hasselt-Kiewit</option>
+    <option value="EBZR">Zoersel-Oostmalle</option>
+    <option value="EBGB">Grimbergen</option>
+    <option value="EHMZ">Midden-Zeeland</option>
+    <option value="EHSE">Breda International (Seppe)</option>
+    <option value="EHBK">Maastricht Aachen</option>
+  </datalist>
+<div id="print-loadsheet-area" class="hidden p-8 text-slate-900 bg-white"></div>
+<script>
+const AIRCRAFT_WB_SPECS = {
+      DR400: {
+        id: 'DR400',
+        name: 'Robin DR400/180',
+        defaultReg: 'OO-NTB',
+        armUnit: 'mm',
+        momUnit: 'mmkg',
+        armDecimals: 1,
+        dow: 608.3,
+        dowArm: 312.95,
+        dowMoment: 190367,
+        armPilot: 408.94,
+        armFront: 408.94,
+        armRear: 1188.72,
+        armBag: 1899.92,
+        armFuel: 1120,
+        fuelDensity: 0.72,
+        maxFuelLiters: 110,
+        burnRateKgPerHour: 25,
+        mtow: 1000,
+        mlw: 1000,
+        maxTraffic: null,
+        hasRearSeat: true,
+        frontLabel: 'Voorpassagier (kg)',
+        cgAft: 564,
+        utilityMaxMass: 910,
+        fwdLimitAtMass(mass) {
+          if (mass <= 750) return 205;
+          if (mass >= 1000) return 428;
+          return 205 + ((mass - 750) / 250) * (428 - 205);
+        },
+        utilityMaxMassAtCg(cg) {
+          if (cg < 205 || cg > 564) return null;
+          if (cg >= 428) return 910;
+          return 750 + ((cg - 205) / (428 - 205)) * (910 - 750);
+        },
+        cgAxisMin: 150,
+        cgAxisMax: 600,
+        cgTickStep: 50,
+        massAxisMin: 600,
+        massAxisMax: 1050,
+        massTickStep: 50
+      },
+      SF25C: {
+        id: 'SF25C',
+        name: 'Falke SF25C (TMG)',
+        defaultReg: 'PH-1271',
+        armUnit: 'm',
+        momUnit: 'mkg',
+        armDecimals: 3,
+        dow: 467.3,
+        dowArm: 2.266,
+        dowMoment: 467.3 * 2.266,
+        armPilot: 1.88,
+        armFront: 1.88,
+        armRear: 0,
+        armBag: 2.45,
+        armFuel: 2.91,
+        fuelDensity: 0.73,
+        maxFuelLiters: 80,
+        burnRateKgPerHour: 11,
+        mtow: 650,
+        mlw: 650,
+        maxTraffic: 180,
+        hasRearSeat: false,
+        frontLabel: 'Passagier / Instructeur (kg)',
+        cgAft: 2.334,
+        utilityMaxMass: null,
+        fwdLimitAtMass() {
+          return 2.143;
+        },
+        utilityMaxMassAtCg() {
+          return null;
+        },
+        cgAxisMin: 2.10,
+        cgAxisMax: 2.38,
+        cgTickStep: 0.04,
+        massAxisMin: 450,
+        massAxisMax: 680,
+        massTickStep: 25
+      }
+    };
+
+    
+    function minutesToHHMM(totalMinutes) {
+      const safe = Math.max(0, Math.round(Number(totalMinutes) || 0));
+      const hours = Math.floor(safe / 60);
+      const mins = safe % 60;
+      return `${String(hours).padStart(2, '0')}:${String(mins).padStart(2, '0')}`;
+    }
+
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function formatDisplayDate(isoDate) {
+      if (!isoDate || typeof isoDate !== 'string') return '';
+      const parts = isoDate.split('-');
+      if (parts.length !== 3) return isoDate;
+      return `${parts[2]}-${parts[1]}-${parts[0]}`;
+    }
+
+    function selectWBAircraft(typeKey) {
+      if (!AIRCRAFT_WB_SPECS[typeKey]) return;
+      selectedWBAircraft = typeKey;
+      const spec = AIRCRAFT_WB_SPECS[typeKey];
+
+      const btnDR = document.getElementById('wb-ac-DR400');
+      const btnSF = document.getElementById('wb-ac-SF25C');
+      if (btnDR && btnSF) {
+        if (typeKey === 'DR400') {
+          btnDR.className = 'p-3.5 rounded-xl border-2 border-[#38bdf8] bg-sky-500/10 text-left transition cursor-pointer';
+          btnSF.className = 'p-3.5 rounded-xl border-2 border-[#334155] bg-[#0b1220] hover:border-slate-500 text-left transition cursor-pointer';
+        } else {
+          btnSF.className = 'p-3.5 rounded-xl border-2 border-[#38bdf8] bg-sky-500/10 text-left transition cursor-pointer';
+          btnDR.className = 'p-3.5 rounded-xl border-2 border-[#334155] bg-[#0b1220] hover:border-slate-500 text-left transition cursor-pointer';
+        }
+      }
+
+      const regEl = document.getElementById('wb-reg');
+      const frontLbl = document.getElementById('wb-lbl-front');
+      const rearWrap = document.getElementById('wb-rear-wrap');
+      const rearInput = document.getElementById('wb-w-rear');
+      const fuelLbl = document.getElementById('wb-lbl-fuel');
+      const fuelInput = document.getElementById('wb-fuel-l');
+      const tripInput = document.getElementById('wb-trip-hours');
+      const burnNorm = document.getElementById('wb-burn-norm');
+      const thArm = document.getElementById('wb-th-arm');
+      const thMom = document.getElementById('wb-th-mom');
+
+      if (regEl) regEl.value = spec.defaultReg;
+      if (frontLbl) frontLbl.textContent = spec.frontLabel;
+      if (rearWrap) rearWrap.classList.toggle('hidden', !spec.hasRearSeat);
+      if (rearInput && !spec.hasRearSeat) rearInput.value = '0';
+      if (fuelLbl) fuelLbl.textContent = `Brandstof (L — max ${spec.maxFuelLiters})`;
+      if (fuelInput) fuelInput.value = typeKey === 'DR400' ? '110' : '40';
+      if (tripInput) tripInput.value = typeKey === 'DR400' ? '1.1' : '1.5';
+      if (burnNorm) burnNorm.textContent = `${spec.burnRateKgPerHour} kg/u (${spec.fuelDensity.toFixed(2)} kg/L)`;
+      if (thArm) thArm.textContent = `Arm (${spec.armUnit})`;
+      if (thMom) thMom.textContent = `Moment (${spec.momUnit})`;
+
+      calculateWB();
+    }
+
+    function evaluateWBPoint(mass, cg, spec, checkMass = true) {
+      const fwdLim = spec.fwdLimitAtMass(mass);
+      const aftLim = spec.cgAft;
+      const cgOk = cg >= fwdLim && cg <= aftLim;
+      const massOk = !checkMass || mass <= spec.mtow;
+      let category = '';
+      if (cgOk && massOk && spec.utilityMaxMass !== null) {
+        const utilMax = spec.utilityMaxMassAtCg(cg);
+        category = (utilMax !== null && mass <= utilMax) ? 'Utility' : 'Normal';
+      }
+      return {
+        ok: cgOk && massOk,
+        cgOk,
+        massOk,
+        fwdLim,
+        aftLim,
+        category
+      };
+    }
+
+    function calculateWB() {
+      const spec = AIRCRAFT_WB_SPECS[selectedWBAircraft];
+      if (!spec) return;
+
+      const reg = (document.getElementById('wb-reg')?.value || spec.defaultReg).trim().toUpperCase();
+      const date = document.getElementById('wb-date')?.value || '';
+      const checkedBy = (document.getElementById('wb-checked-by')?.value || '').trim();
+      const from = (document.getElementById('wb-from')?.value || '').trim().toUpperCase();
+      const to = (document.getElementById('wb-to')?.value || '').trim().toUpperCase();
+
+      const wPilot = Math.max(0, Number(document.getElementById('wb-w-pilot')?.value) || 0);
+      const wFront = Math.max(0, Number(document.getElementById('wb-w-front')?.value) || 0);
+      const wRear = spec.hasRearSeat ? Math.max(0, Number(document.getElementById('wb-w-rear')?.value) || 0) : 0;
+      const wBag = Math.max(0, Number(document.getElementById('wb-w-bag')?.value) || 0);
+      const fuelLiters = Math.max(0, Number(document.getElementById('wb-fuel-l')?.value) || 0);
+      const tripHours = Math.max(0, Number(document.getElementById('wb-trip-hours')?.value) || 0);
+
+      const totalMins = Math.round(tripHours * 60);
+      const durHHMM = minutesToHHMM(totalMins);
+      const durDisplayEl = document.getElementById('wb-duration-display');
+      if (durDisplayEl) {
+        durDisplayEl.textContent = `${durHHMM} (${tripHours.toFixed(2)} u)`;
+      }
+
+      const mPilot = wPilot * spec.armPilot;
+      const mFront = wFront * spec.armFront;
+      const mRear = wRear * spec.armRear;
+      const mBag = wBag * spec.armBag;
+
+      const trafficMass = wPilot + wFront + wRear + wBag;
+      const trafficMoment = mPilot + mFront + mRear + mBag;
+      const trafficArm = trafficMass > 0 ? trafficMoment / trafficMass : 0;
+
+      const dowMass = spec.dow;
+      const dowMoment = spec.dowMoment;
+      const dowArm = dowMass > 0 ? dowMoment / dowMass : 0;
+
+      const zfwMass = dowMass + trafficMass;
+      const zfwMoment = dowMoment + trafficMoment;
+      const zfwArm = zfwMass > 0 ? zfwMoment / zfwMass : 0;
+
+      const fuelMass = fuelLiters * spec.fuelDensity;
+      const fuelMoment = fuelMass * spec.armFuel;
+
+      const towMass = zfwMass + fuelMass;
+      const towMoment = zfwMoment + fuelMoment;
+      const towArm = towMass > 0 ? towMoment / towMass : 0;
+
+      const tripFuelMass = tripHours * spec.burnRateKgPerHour;
+      const tripFuelMoment = tripFuelMass * spec.armFuel;
+
+      const lwMass = towMass - tripFuelMass;
+      const lwMoment = towMoment - tripFuelMoment;
+      const lwArm = lwMass > 0 ? lwMoment / lwMass : 0;
+
+      const towEval = evaluateWBPoint(towMass, towArm, spec, true);
+      const lwEval = evaluateWBPoint(lwMass, lwArm, spec, true);
+
+      const warnings = [];
+      if (!wPilot) warnings.push('Vul het gewicht van de piloot in.');
+      if (fuelLiters > spec.maxFuelLiters) {
+        warnings.push(`Brandstof (${fuelLiters} L) overschrijdt de maximumcapaciteit van ${spec.maxFuelLiters} L.`);
+      }
+      if (spec.maxTraffic !== null && trafficMass > spec.maxTraffic) {
+        warnings.push(`Verkeerslast (${trafficMass.toFixed(1)} kg) overschrijdt het maximum van ${spec.maxTraffic} kg.`);
+      }
+      if (!towEval.massOk) {
+        warnings.push(`Startmassa TOW (${towMass.toFixed(1)} kg) overschrijdt MTOW (${spec.mtow} kg).`);
+      }
+      if (!lwEval.massOk) {
+        warnings.push(`Landingsmassa LW (${lwMass.toFixed(1)} kg) overschrijdt MLW (${spec.mlw} kg).`);
+      }
+      if (tripFuelMass > fuelMass) {
+        warnings.push(`Verbruikte brandstof (${tripFuelMass.toFixed(1)} kg) is hoger dan de startbrandstof (${fuelMass.toFixed(1)} kg).`);
+      }
+      if (!towEval.cgOk) {
+        warnings.push(`Zwaartepunt bij start (TOW CG ${towArm.toFixed(spec.armDecimals)} ${spec.armUnit}) ligt buiten de enveloppe (${towEval.fwdLim.toFixed(spec.armDecimals)} – ${towEval.aftLim.toFixed(spec.armDecimals)} ${spec.armUnit}).`);
+      }
+      if (!lwEval.cgOk) {
+        warnings.push(`Zwaartepunt bij landing (LW CG ${lwArm.toFixed(spec.armDecimals)} ${spec.armUnit}) ligt buiten de enveloppe (${lwEval.fwdLim.toFixed(spec.armDecimals)} – ${lwEval.aftLim.toFixed(spec.armDecimals)} ${spec.armUnit}).`);
+      }
+
+      const badgeEl = document.getElementById('wb-status-badge');
+      const catPillEl = document.getElementById('wb-category-pill');
+      const warnEl = document.getElementById('wb-warnings');
+
+      if (badgeEl) {
+        if (warnings.length === 0) {
+          badgeEl.textContent = `BINNEN LIMIETEN${towEval.category ? ' (' + towEval.category.toUpperCase() + ')' : ''}`;
+          badgeEl.className = 'text-xs font-bold px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40';
+        } else {
+          badgeEl.textContent = 'LIMIET OVERSCHREDEN';
+          badgeEl.className = 'text-xs font-bold px-3 py-1 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/40';
+        }
+      }
+
+      if (catPillEl) {
+        if (spec.id === 'DR400') {
+          catPillEl.classList.remove('hidden');
+          catPillEl.textContent = towEval.ok ? `${towEval.category.toUpperCase()} CATEGORY` : 'BUITEN LIMIET';
+          catPillEl.className = towEval.ok
+            ? (towEval.category === 'Utility'
+              ? 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40'
+              : 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-sky-500/20 text-[#38bdf8] border border-sky-400/40')
+            : 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/40';
+        } else {
+          catPillEl.classList.add('hidden');
+        }
+      }
+
+      if (warnEl) {
+        warnEl.innerHTML = warnings.map((w) => `
+          <div class="rounded-xl bg-rose-500/15 border border-rose-500/40 px-3.5 py-2 text-xs font-semibold text-rose-200">
+            ⚠ ${escapeHtml(w)}
+          </div>
+        `).join('');
+      }
+
+      const fmtArm = (val) => val.toFixed(spec.armDecimals);
+      const fmtMom = (val) => spec.momUnit === 'mmkg' ? Math.round(val).toLocaleString('nl-BE') : val.toFixed(2);
+
+      const rows = [
+        { label: 'Piloot', mass: wPilot, arm: spec.armPilot, mom: mPilot, cls: '' },
+        { label: spec.hasRearSeat ? 'Voorpassagier' : 'Passagier / Instructeur', mass: wFront, arm: spec.armFront, mom: mFront, cls: '' },
+        ...(spec.hasRearSeat ? [{ label: 'Achterbank', mass: wRear, arm: spec.armRear, mom: mRear, cls: '' }] : []),
+        { label: 'Bagage', mass: wBag, arm: spec.armBag, mom: mBag, cls: '' },
+        { label: 'Totale verkeerslast (Traffic Load)', mass: trafficMass, arm: trafficArm, mom: trafficMoment, cls: 'bg-[#1e293b]/80 font-bold text-[#f8fafc]' },
+        { label: 'Dry Operating Weight (DOW)', mass: dowMass, arm: dowArm, mom: dowMoment, cls: '' },
+        { label: 'Zero Fuel Weight (ZFW)', mass: zfwMass, arm: zfwArm, mom: zfwMoment, cls: 'bg-[#1e293b]/80 font-bold text-[#f8fafc]' },
+        { label: `Brandstof start (${fuelLiters} L)`, mass: fuelMass, arm: spec.armFuel, mom: fuelMoment, cls: '' },
+        { label: 'Take-Off Weight (TOW)', mass: towMass, arm: towArm, mom: towMoment, cls: 'bg-sky-500/15 font-bold text-[#38bdf8]' },
+        { label: `Reisbrandstof (${durHHMM} / ${tripHours.toFixed(1)} u)`, mass: -tripFuelMass, arm: spec.armFuel, mom: -tripFuelMoment, cls: 'text-[#94a3b8]' },
+        { label: 'Landing Weight (LW)', mass: lwMass, arm: lwArm, mom: lwMoment, cls: 'bg-emerald-500/15 font-bold text-emerald-300' }
+      ];
+
+      const tbodyEl = document.getElementById('wb-table-body');
+      if (tbodyEl) {
+        tbodyEl.innerHTML = rows.map((r) => `
+          <tr class="${r.cls}">
+            <td class="py-2 px-3">${escapeHtml(r.label)}</td>
+            <td class="py-2 px-3 text-right font-mono">${r.mass.toFixed(1)}</td>
+            <td class="py-2 px-3 text-right font-mono">${fmtArm(r.arm)}</td>
+            <td class="py-2 px-3 text-right font-mono">${fmtMom(r.mom)}</td>
+          </tr>
+        `).join('');
+      }
+
+      latestWBResult = {
+        typeKey: selectedWBAircraft,
+        spec,
+        reg,
+        date,
+        checkedBy,
+        from,
+        to,
+        wPilot,
+        wFront,
+        wRear,
+        wBag,
+        fuelLiters,
+        fuelMass,
+        tripHours,
+        durHHMM,
+        tripFuelMass,
+        trafficMass,
+        trafficArm,
+        trafficMoment,
+        dowMass,
+        dowArm,
+        dowMoment,
+        zfwMass,
+        zfwArm,
+        zfwMoment,
+        towMass,
+        towArm,
+        towMoment,
+        lwMass,
+        lwArm,
+        lwMoment,
+        towEval,
+        lwEval,
+        warnings,
+        rows,
+        fmtArm,
+        fmtMom
+      };
+
+      const svgMarkup = buildCGEnvelopeSVG(latestWBResult);
+      const container = document.getElementById('wb-cg-chart');
+      if (container) container.innerHTML = svgMarkup;
+
+      const summaryEl = document.getElementById('wb-cg-summary');
+      if (summaryEl) {
+        summaryEl.innerHTML = `
+          <div class="flex justify-between"><span>ZFW:</span><span class="font-mono font-semibold text-teal-300">${zfwMass.toFixed(1)} kg @ ${fmtArm(zfwArm)} ${spec.armUnit}</span></div>
+          <div class="flex justify-between"><span>TOW:</span><span class="font-mono font-semibold ${towEval.ok ? 'text-[#38bdf8]' : 'text-rose-400'}">${towMass.toFixed(1)} kg @ ${fmtArm(towArm)} ${spec.armUnit}${towEval.category ? ' (' + towEval.category + ')' : ''}</span></div>
+          <div class="flex justify-between"><span>LW:</span><span class="font-mono font-semibold ${lwEval.ok ? 'text-amber-300' : 'text-rose-400'}">${lwMass.toFixed(1)} kg @ ${fmtArm(lwArm)} ${spec.armUnit}</span></div>
+        `;
+      }
+    }
+
+    function buildCGEnvelopeSVG(res) {
+      const { spec, dowArm, dowMass, zfwArm, zfwMass, towArm, towMass, lwArm, lwMass, towEval } = res;
+      const W = 720;
+      const H = 450;
+      const padL = 64;
+      const padR = 24;
+      const padT = 36;
+      const padB = 52;
+      const plotW = W - padL - padR;
+      const plotH = H - padT - padB;
+
+      const xScale = (cg) => padL + ((cg - spec.cgAxisMin) / (spec.cgAxisMax - spec.cgAxisMin)) * plotW;
+      const yScale = (m) => padT + plotH - ((m - spec.massAxisMin) / (spec.massAxisMax - spec.massAxisMin)) * plotH;
+
+      let gridHtml = '';
+      for (let x = spec.cgAxisMin; x <= spec.cgAxisMax + 1e-6; x += spec.cgTickStep) {
+        const px = xScale(x);
+        const lbl = spec.id === 'DR400' ? x.toFixed(0) : x.toFixed(2);
+        gridHtml += `<line x1="${px.toFixed(1)}" y1="${padT}" x2="${px.toFixed(1)}" y2="${padT + plotH}" stroke="#e2e8f0" stroke-width="1"/>`;
+        gridHtml += `<text x="${px.toFixed(1)}" y="${padT + plotH + 16}" text-anchor="middle" font-size="10.5" fill="#334155">${lbl}</text>`;
+      }
+      for (let y = spec.massAxisMin; y <= spec.massAxisMax + 1e-6; y += spec.massTickStep) {
+        const py = yScale(y);
+        gridHtml += `<line x1="${padL}" y1="${py.toFixed(1)}" x2="${padL + plotW}" y2="${py.toFixed(1)}" stroke="#e2e8f0" stroke-width="1"/>`;
+        gridHtml += `<text x="${padL - 8}" y="${(py + 4).toFixed(1)}" text-anchor="end" font-size="10.5" fill="#334155">${y.toFixed(0)}</text>`;
+      }
+
+      let envHtml = '';
+      if (spec.id === 'DR400') {
+        const normalPts = [
+          [205, spec.massAxisMin],
+          [205, 750],
+          [428, 1000],
+          [564, 1000],
+          [564, spec.massAxisMin]
+        ].map(([cx, cy]) => `${xScale(cx).toFixed(1)},${yScale(cy).toFixed(1)}`).join(' ');
+
+        const utilPts = [
+          [205, spec.massAxisMin],
+          [205, 750],
+          [428, 910],
+          [564, 910],
+          [564, spec.massAxisMin]
+        ].map(([cx, cy]) => `${xScale(cx).toFixed(1)},${yScale(cy).toFixed(1)}`).join(' ');
+
+        envHtml = `
+          <polygon points="${normalPts}" fill="#dbeafe" fill-opacity="0.78" stroke="#1d4ed8" stroke-width="2"/>
+          <polygon points="${utilPts}" fill="#dcfce7" fill-opacity="0.72" stroke="#15803d" stroke-width="1.8" stroke-dasharray="5,3"/>
+          <text x="${xScale(496).toFixed(1)}" y="${yScale(955).toFixed(1)}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e40af">NORMAL CATEGORY</text>
+          <text x="${xScale(496).toFixed(1)}" y="${yScale(810).toFixed(1)}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">UTILITY CATEGORY</text>
+          <text x="${xScale(428).toFixed(1)}" y="${padT - 6}" text-anchor="middle" font-size="10" font-weight="600" fill="#1d4ed8">428 mm @ 1000 kg</text>
+          <text x="${xScale(564).toFixed(1)}" y="${padT - 6}" text-anchor="middle" font-size="10" font-weight="600" fill="#1d4ed8">Aft 564 mm</text>
+        `;
+      } else {
+        const envX = xScale(2.143);
+        const envW = xScale(spec.cgAft) - envX;
+        const envYTop = yScale(spec.mtow);
+        const envH = yScale(spec.massAxisMin) - envYTop;
+        envHtml = `
+          <rect x="${envX.toFixed(1)}" y="${envYTop.toFixed(1)}" width="${envW.toFixed(1)}" height="${envH.toFixed(1)}" fill="#dbeafe" fill-opacity="0.78" stroke="#1d4ed8" stroke-width="2"/>
+          <line x1="${padL}" y1="${envYTop.toFixed(1)}" x2="${padL + plotW}" y2="${envYTop.toFixed(1)}" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="5,4"/>
+          <text x="${padL + plotW - 6}" y="${(envYTop - 5).toFixed(1)}" text-anchor="end" font-size="10.5" font-weight="700" fill="#b91c1c">Max massa: ${spec.mtow} kg</text>
+          <text x="${envX.toFixed(1)}" y="${padT - 6}" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">Fwd 2,143 m</text>
+          <text x="${(envX + envW).toFixed(1)}" y="${padT - 6}" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">Aft 2,334 m</text>
+        `;
+      }
+
+      const zfwPt = { x: xScale(zfwArm), y: yScale(zfwMass) };
+      const towPt = { x: xScale(towArm), y: yScale(towMass) };
+      const lwPt  = { x: xScale(lwArm),  y: yScale(lwMass) };
+      const dowPt = { x: xScale(dowArm), y: yScale(dowMass) };
+      const dowVisible = dowMass >= spec.massAxisMin;
+
+      return `
+        <svg viewBox="0 0 ${W} ${H}" class="w-full h-auto bg-white rounded-lg border border-slate-300">
+          <text x="${W / 2}" y="20" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">
+            ${escapeHtml(spec.name)} (${escapeHtml(res.reg)}) — CG Envelop (${spec.armUnit} vs. kg)
+          </text>
+          <rect x="${padL}" y="${padT}" width="${plotW}" height="${plotH}" fill="#f8fafc" stroke="#64748b" stroke-width="1"/>
+          ${gridHtml}
+          ${envHtml}
+
+          <polyline points="${zfwPt.x.toFixed(1)},${zfwPt.y.toFixed(1)} ${towPt.x.toFixed(1)},${towPt.y.toFixed(1)} ${lwPt.x.toFixed(1)},${lwPt.y.toFixed(1)}" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+
+          ${dowVisible ? `
+            <rect x="${(dowPt.x - 4).toFixed(1)}" y="${(dowPt.y - 4).toFixed(1)}" width="8" height="8" fill="#475569"/>
+            <text x="${(dowPt.x + 8).toFixed(1)}" y="${(dowPt.y + 4).toFixed(1)}" font-size="10.5" font-weight="600" fill="#334155">
+              DOW (${dowMass.toFixed(1)} kg @ ${dowArm.toFixed(spec.armDecimals)})
+            </text>
+          ` : ''}
+
+          <circle cx="${zfwPt.x.toFixed(1)}" cy="${zfwPt.y.toFixed(1)}" r="4.5" fill="#0f766e" stroke="#ffffff" stroke-width="1"/>
+          <text x="${(zfwPt.x - 6).toFixed(1)}" y="${(zfwPt.y + 15).toFixed(1)}" text-anchor="end" font-size="10.5" font-weight="700" fill="#0f766e">
+            ZFW (${zfwMass.toFixed(1)} kg @ ${zfwArm.toFixed(spec.armDecimals)})
+          </text>
+
+          <polygon points="${towPt.x.toFixed(1)},${(towPt.y - 5.5).toFixed(1)} ${(towPt.x - 5.5).toFixed(1)},${(towPt.y + 4.5).toFixed(1)} ${(towPt.x + 5.5).toFixed(1)},${(towPt.y + 4.5).toFixed(1)}" fill="${towEval.ok ? '#15803d' : '#dc2626'}" stroke="#ffffff" stroke-width="1"/>
+          <text x="${(towPt.x + 8).toFixed(1)}" y="${(towPt.y - 4).toFixed(1)}" font-size="10.5" font-weight="700" fill="${towEval.ok ? '#15803d' : '#dc2626'}">
+            TOW (${towMass.toFixed(1)} kg @ ${towArm.toFixed(spec.armDecimals)})
+          </text>
+
+          <polygon points="${lwPt.x.toFixed(1)},${(lwPt.y - 5).toFixed(1)} ${(lwPt.x + 5).toFixed(1)},${lwPt.y.toFixed(1)} ${lwPt.x.toFixed(1)},${(lwPt.y + 5).toFixed(1)} ${(lwPt.x - 5).toFixed(1)},${lwPt.y.toFixed(1)}" fill="#d97706" stroke="#ffffff" stroke-width="1"/>
+          <text x="${(lwPt.x + 8).toFixed(1)}" y="${(lwPt.y + 13).toFixed(1)}" font-size="10.5" font-weight="700" fill="#b45309">
+            LW (${lwMass.toFixed(1)} kg @ ${lwArm.toFixed(spec.armDecimals)})
+          </text>
+
+          <text x="${padL + plotW / 2}" y="${H - 12}" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">
+            Zwaartepunt / CG achter Datum (${spec.armUnit})
+          </text>
+          <text x="18" y="${padT + plotH / 2}" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a" transform="rotate(-90 18 ${padT + plotH / 2})">
+            Massa (kg)
+          </text>
+        </svg>
+      `;
+    }
+
+    function buildLoadsheetPdfFilename(res) {
+      const euDate = formatDisplayDate(res.date) || formatDisplayDate(new Date().toISOString().slice(0, 10));
+      const cleanPart = (val, fallback) =>
+        String(val || fallback)
+          .trim()
+          .toUpperCase()
+          .replace(/[\/\\:*?"<>|]/g, '-');
+
+      const reg = cleanPart(res.reg, 'REG');
+      const from = cleanPart(res.from, 'DEP');
+      const to = cleanPart(res.to, 'ARR');
+
+      const counterKey = 'kac_wb_pdf_counters_v1';
+      const dayRegKey = `${euDate}_${reg}`;
+      let counters = {};
+      try {
+        counters = JSON.parse(localStorage.getItem(counterKey) || '{}');
+      } catch (e) {
+        counters = {};
+      }
+
+      const seq = (Number(counters[dayRegKey]) || 0) + 1;
+      counters[dayRegKey] = seq;
+
+      const keys = Object.keys(counters);
+      if (keys.length > 30) {
+        delete counters[keys[0]];
+      }
+      try {
+        localStorage.setItem(counterKey, JSON.stringify(counters));
+      } catch (e) {}
+
+      const baseName = `${euDate} - ${reg} - ${from} - ${to}`;
+      return seq > 1 ? `${baseName} - ${String(seq).padStart(2, '0')}` : baseName;
+    }
+
+    function printA4Loadsheet() {
+      if (!latestWBResult) calculateWB();
+      const res = latestWBResult;
+      const printArea = document.getElementById('print-loadsheet-area');
+      if (!res || !printArea) return;
+
+      const statusText = res.warnings.length === 0
+        ? `WITHIN LIMITS${res.towEval.category ? ' (' + res.towEval.category.toUpperCase() + ')' : ''}`
+        : 'OUT OF LIMITS / LIMIET OVERSCHREDEN';
+      const pdfName = buildLoadsheetPdfFilename(res);
+      const printSvg = buildCGEnvelopeSVG(res);
+
+      printArea.innerHTML = `
+        <div class="border-b-2 border-slate-900 pb-4 mb-5 flex items-start justify-between">
+          <div>
+            <h1 class="text-2xl font-extrabold tracking-tight">MASS &amp; BALANCE LOADSHEET</h1>
+            <p class="text-sm text-slate-600 mt-0.5">${escapeHtml(res.spec.name)} &bull; Registratie: <strong>${escapeHtml(res.reg)}</strong></p>
+          </div>
+          <div class="text-right">
+            <div class="text-xs font-bold uppercase px-3 py-1 rounded border border-slate-900">${escapeHtml(statusText)}</div>
+            <div class="text-xs text-slate-500 mt-1">Datum: ${escapeHtml(formatDisplayDate(res.date) || '-')}</div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-4 gap-3 bg-slate-50 border border-slate-200 rounded-lg p-3 mb-5 text-xs">
+          <div><span class="text-slate-500 block uppercase font-semibold">Vertrek (From)</span><strong>${escapeHtml(res.from || '-')}</strong></div>
+          <div><span class="text-slate-500 block uppercase font-semibold">Aankomst (To)</span><strong>${escapeHtml(res.to || '-')}</strong></div>
+          <div><span class="text-slate-500 block uppercase font-semibold">Geplande duur</span><strong>${escapeHtml(res.durHHMM)} (${res.tripHours.toFixed(2)} u)</strong></div>
+          <div><span class="text-slate-500 block uppercase font-semibold">Naam piloot</span><strong>${escapeHtml(res.checkedBy || '-')}</strong></div>
+        </div>
+
+        <table class="w-full text-xs border-collapse border border-slate-300 mb-5 tabular-nums">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="border border-slate-300 py-2 px-2.5 text-left">Beladingspost</th>
+              <th class="border border-slate-300 py-2 px-2.5 text-right">Massa (kg)</th>
+              <th class="border border-slate-300 py-2 px-2.5 text-right">Arm (${res.spec.armUnit})</th>
+              <th class="border border-slate-300 py-2 px-2.5 text-right">Moment (${res.spec.momUnit})</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${res.rows.map((r) => `
+              <tr>
+                <td class="border border-slate-300 py-1.5 px-2.5">${escapeHtml(r.label)}</td>
+                <td class="border border-slate-300 py-1.5 px-2.5 text-right font-mono">${r.mass.toFixed(1)}</td>
+                <td class="border border-slate-300 py-1.5 px-2.5 text-right font-mono">${res.fmtArm(r.arm)}</td>
+                <td class="border border-slate-300 py-1.5 px-2.5 text-right font-mono">${res.fmtMom(r.mom)}</td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+
+        <div class="grid grid-cols-3 gap-4 text-xs border border-slate-200 rounded-lg p-3 mb-5">
+          <div><strong>ZFW:</strong> ${res.zfwMass.toFixed(1)} kg (${res.fmtArm(res.zfwArm)} ${res.spec.armUnit})</div>
+          <div><strong>TOW:</strong> ${res.towMass.toFixed(1)} kg (${res.fmtArm(res.towArm)} ${res.spec.armUnit})</div>
+          <div><strong>LW:</strong> ${res.lwMass.toFixed(1)} kg (${res.fmtArm(res.lwArm)} ${res.spec.armUnit})</div>
+        </div>
+
+        <div class="mt-2">
+          ${printSvg}
+        </div>
+        <p class="mt-4 text-xs font-bold border border-slate-900 rounded p-2">Gebruik op eigen verantwoordelijkheid. Deze app is een hulpmiddel; de piloot-gezagvoerder controleert de berekening met het vlieghandboek (AFM/POH) en het actuele weegrapport.</p>
+      `;
+
+      const originalTitle = document.title;
+      document.title = pdfName;
+
+      printArea.classList.remove('hidden');
+      window.print();
+      setTimeout(() => {
+        printArea.classList.add('hidden');
+        document.title = originalTitle;
+      }, 600);
+    }
+
+let selectedWBAircraft='SF25C', latestWBResult=null;
+addEventListener('DOMContentLoaded',()=>{
+  const n=document.getElementById('wb-checked-by');
+  try{n.value=localStorage.getItem('kac_pilot_name')||'';}catch(e){}
+  n.addEventListener('input',()=>{try{localStorage.setItem('kac_pilot_name',n.value.trim());}catch(e){}});
+  document.getElementById('wb-date').value=new Date().toISOString().slice(0,10);
+  selectWBAircraft('SF25C');
+  const F=['reg','from','to','w-pilot','w-front','w-rear','w-bag','fuel-l','trip-hours'];
+  const el=i=>document.getElementById('wb-'+i);
+  const save=()=>{try{localStorage.setItem('kac_inputs',JSON.stringify({ac:selectedWBAircraft,v:F.map(i=>el(i).value)}));}catch(e){}};
+  try{const o=JSON.parse(localStorage.getItem('kac_inputs'));if(o){selectWBAircraft(o.ac);F.forEach((i,k)=>el(i).value=o.v[k]);calculateWB();}}catch(e){}
+  document.getElementById('view-wb').addEventListener('input',save);
+  ['DR400','SF25C'].forEach(a=>document.getElementById('wb-ac-'+a).addEventListener('click',save));
+  const b=document.getElementById('b-theme');
+  const set=d=>{document.documentElement.classList.toggle('dag',d);b.textContent=d?'🌙':'☀️';try{localStorage.setItem('kac_theme',d?'dag':'nacht');}catch(e){}};
+  let d=false;try{d=localStorage.getItem('kac_theme')==='dag';}catch(e){}
+  set(d);b.onclick=()=>set(!document.documentElement.classList.contains('dag'));
+});
+</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script></body></html>
